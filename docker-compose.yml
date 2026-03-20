@@ -1,8 +1,6 @@
 name: ${COMPOSE_PROJECT_NAME}
 services:
-
   postgres:
-
     image: postgres:16
 
     container_name: postgres_db
@@ -18,15 +16,11 @@ services:
       POSTGRES_DB: ${POSTGRES_DB}
 
     ports:
-
       - "${POSTGRES_PORT_HOST}:${POSTGRES_PORT_CONTAINER}"
 
     volumes:
-
       - postgres_data:/var/lib/postgresql/data
 
 volumes:
-
   postgres_data:
-
     name: volume-spring-security

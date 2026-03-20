@@ -35,3 +35,5 @@ build/
 ### Credenciais ###
 .env
 application-dev.properties
+app.key
+app.pub
